@@ -23,5 +23,8 @@ compile_commands.json
 # Test files
 *.log
 
+# Subject PDFs
+*.subject.pdf
+
 # GoogleTEST
 libs/googletest
